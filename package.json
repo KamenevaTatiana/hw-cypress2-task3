@@ -1,0 +1,15 @@
+{
+  "name": "hw-cypress2-task3",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Kameneva Tatiana",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run --record --key 12270b3f-670f-4e5d-bf10-2bae3206c216"
+  },
+  "devDependencies": {
+    "cypress": "^15.16.0"
+  }
+}
